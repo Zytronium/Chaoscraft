@@ -276,7 +276,7 @@ async def main_loop():
                 continue
 
             # Players are online, wait random interval
-            wait_time = random.uniform(3, 30)  # 3 seconds to 30 seconds
+            wait_time = random.uniform(15, 120)  # 15 seconds to 2 minutes
             log(f"{len(players)} player(s) online. Next event in {wait_time:.1f}s")
             time.sleep(wait_time)
 
